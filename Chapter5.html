@@ -1,88 +1,417 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>V77 - CHAPTER 5 - THE WHISTLEBLOWER</title>
+
+<title>Chapter 5: The Whistleblower | The Jamil Doctrine V77</title>
+
+<meta name="description" content="Chapter 5 of The Jamil Doctrine V77 examines Jacob Coxon's public resignation statement and its warning about AI safety, accountability, and international governance.">
+
+<meta name="robots" content="index, follow">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;padding:0;font-family:Georgia,serif;background:linear-gradient(180deg,#0a1f3d 0%,#0d3a6b 40%,#1a6fc4 80%,#1e90e8 100%);background-attachment:fixed;color:#fff;line-height:1.9;overflow-x:hidden;text-align:center}
-.header{text-align:center;padding:30px 12px 5px 12px}
-.header h1{font-size:38px;font-style:italic;margin:0;font-weight:900}
-.header h2{font-size:36px;margin:15px 0}
-.header h3{font-size:26px;font-style:italic;margin:15px 0;line-height:1.4}
-.header p{font-size:19px;font-style:italic;margin:10px 0}
-.badge{background:#fff;color:#0a1f3d;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;word-break:break-all}
-.container{max-width:820px;margin:0 auto;padding:10px 18px 30px 18px;text-align:left}
-.container h3{border-left:5px solid #fff;padding-left:12px;font-size:20px;font-style:italic}
-.proof-box{background:rgba(255,255,255,0.12);border:2px solid #fff;padding:18px;border-radius:10px;margin:20px 0}
-.quote{background:rgba(255,255,255,0.15);border-left:5px solid #fff;padding:15px;margin:20px 0;font-style:italic}
-.serial-wrap{max-width:820px;margin:20px auto;padding:0 12px;text-align:left}
-.serial-title{text-align:center;font-size:18px;margin:10px 0}
-.ch-btn{display:block;text-decoration:none;background:#eaf4ff;border-radius:15px;padding:18px 20px;margin:10px 0;font-size:20px;font-style:italic;color:#0a1f3d}
-.ch-active{display:block;text-decoration:none;background:#fff;border:3px solid #fff;border-radius:15px;padding:18px 20px;margin:10px 0;font-size:20px;font-style:italic;color:#0a1f3d}
-.footer{text-align:center;padding:20px 12px;font-size:14px;border-top:1px solid rgba(255,255,255,0.4);line-height:2}
-.footer a{color:#fff;word-break:break-all}
-.nowrap{white-space:nowrap}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+    font-style: italic;
+    background: linear-gradient(
+        180deg,
+        #0a1f3d 0%,
+        #0d3a6b 40%,
+        #1a6fc4 80%,
+        #1e90e8 100%
+    );
+    background-attachment: fixed;
+    color: #fff;
+    line-height: 1.9;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 12px 5px;
+}
+
+.header h1 {
+    font-size: clamp(28px, 5vw, 38px);
+    margin: 0;
+    font-weight: 900;
+}
+
+.header h2 {
+    font-size: clamp(27px, 5vw, 36px);
+    margin: 15px 0;
+}
+
+.header h3 {
+    font-size: clamp(22px, 4vw, 26px);
+    margin: 15px 0;
+    line-height: 1.4;
+}
+
+.header p {
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.badge {
+    background: #fff;
+    color: #0a1f3d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    overflow-wrap: anywhere;
+}
+
+.container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 10px 18px 30px;
+    text-align: left;
+}
+
+.container h3 {
+    border-left: 5px solid #fff;
+    padding-left: 12px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.proof-box {
+    background: rgba(255,255,255,0.12);
+    border: 2px solid #fff;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+.quote {
+    background: rgba(255,255,255,0.15);
+    border-left: 5px solid #fff;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.serial-wrap {
+    max-width: 820px;
+    margin: 20px auto;
+    padding: 0 12px;
+    text-align: left;
+}
+
+.serial-title {
+    text-align: center;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.ch-btn,
+.ch-active {
+    display: block;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 18px 20px;
+    margin: 10px 0;
+    font-size: 20px;
+    color: #0a1f3d;
+    text-align: left;
+}
+
+.ch-btn {
+    background: #eaf4ff;
+}
+
+.ch-active {
+    background: #fff;
+    border: 3px solid #fff;
+}
+
+.ch-btn:hover,
+.ch-active:hover {
+    background: #d4eaff;
+}
+
+a {
+    font-style: italic;
+}
+
+a:focus {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px 12px;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.4);
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.footer a {
+    color: #fff;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.source-link {
+    color: #fff;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding-top: 22px;
+    }
+
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .container h3 {
+        font-size: 19px;
+    }
+
+    .proof-box {
+        padding: 14px;
+    }
+
+    .ch-btn,
+    .ch-active {
+        font-size: 17px;
+        padding: 15px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<div class="header">
-<h1>DOCTRINE</h1>
-<h2>V77</h2>
-<h3>CHAPTER 5 - THE<br>WHISTLEBLOWER</h3>
-<p>Authored by Muhammad Jamil<br>Tanoli - <span class="nowrap">Abbottabad, Pakistan</span></p>
-<p>DOI: 10.5281/zenodo.24540167 |<br>Independent Proposal</p>
-<p><span class="badge">DOI 10.5281/zenodo.24540167</span></p>
-</div>
+<header class="header">
+    <h1>DOCTRINE</h1>
+    <h2>V77</h2>
+    <h3>CHAPTER 5 - THE<br>WHISTLEBLOWER</h3>
 
-<div class="container">
-<h3>Jacob Coxon - Public Resignation Statement - 9 September 2026</h3>
-<p>According to his public resignation statement dated 9 September 2026, Jacob Coxon stated that he resigned and raised safety concerns. This Chapter presents his public statement as a public claim for consideration.</p>
-<div class="proof-box">
-<b>REFERENCE - Public Post on X:</b><br><br>
-<b>Jacob Coxon @hilbertspaess</b><br>
-"I resigned from Anthropic today. I spent the last three years doing pretraining research at both OpenAI and Anthropic. Neither company is acting responsibly. They are racing straight to self-improving superintelligence and gambling with our lives."<br><br>
-<b>Date: 09 Sep 2026 - 5:04 AM (Pakistan Time)</b><br>
-<b>Views: 175 Million | Likes: 798K | Reposts: 205K</b><br><br>
-<b>Note:</b> His exact job title, full employment history and resignation date have not been independently verified by this Doctrine and should be verified separately from the original X post. A social media post alone is not proof of full employment history.
-</div>
-<p>He stated that he had spent three years doing pretraining research at OpenAI and Anthropic, and in his view, leading labs were moving too fast toward self-improving superintelligence without adequate safeguards.</p>
-<p>In his own words, he felt he could not stay silent, and he warned the world about this risk.</p>
-<div class="quote">"According to his public statement, he said he was inside the system, he saw a danger, and he resigned because he felt he could not stay silent."</div>
-<h3>And Still, The Institutions Stayed Silent</h3>
-<p>Whether institutions responded adequately remains a matter of public debate. This Doctrine argues that his warning deserves serious, neutral consideration under international law.</p>
-<p>Why? Because AI is profitable. AI is powerful. And the institutions that must limit AI are the ones benefiting from it.</p>
-<p>This is why this Doctrine exists. Not to attack any individual, but to demand a legal framework where no single company, no single lab, and no single system can gamble with the lives of humanity.</p>
-<h3>Conclusion</h3>
-<p>Jacob Coxon's resignation statement is presented here as a public claim for consideration. It is a warning that, in the view of this Doctrine, deserves neutral assessment.</p>
-<p>This Chapter is presented as a factual record of a public statement, with neutral language, for the consideration of the United Nations, the International Court of Justice, and all humanity.</p>
+    <p>
+        Authored by Muhammad Jamil<br>
+        Tanoli - <span class="nowrap">Abbottabad, Pakistan</span>
+    </p>
 
-<!-- NEECHE - BUTTON - AB KAAM KARENGE -->
-<div class="serial-wrap">
-<p class="serial-title"><b>V77 - VOLUME 1 - 10 CHAPTERS</b></p>
-<a class="ch-btn" href="Chapter1.html">Chapter 1</a>
-<a class="ch-btn" href="Chapter2.html">Chapter 2</a>
-<a class="ch-btn" href="Chapter3.html">Chapter 3</a>
-<a class="ch-btn" href="Chapter4.html">Chapter 4</a>
-<a class="ch-active" href="Chapter5.html"><b>Chapter 5 - YOU ARE HERE - The Whistleblower</b></a>
-<a class="ch-btn" href="Chapter6.html">Chapter 6</a>
-<a class="ch-btn" href="Chapter7.html">Chapter 7</a>
-<a class="ch-btn" href="Chapter8.html">Chapter 8</a>
-<a class="ch-btn" href="Chapter9.html">Chapter 9</a>
-<a class="ch-btn" href="Chapter10.html">Chapter 10</a>
-<a class="ch-btn" href="index.html" style="text-align:center;background:#fff;"><b>Back To Home - The Jamil Doctrine V77</b></a>
-<p style="text-align:center;font-size:14px;">Chapter 5 of 10 - The Whistleblower</p>
-</div>
+    <p>
+        DOI: 10.5281/zenodo.24540167 |<br>
+        Independent Proposal
+    </p>
 
-<div class="footer">
-<b>V77 - VOLUME 1 - CHAPTER 5 OF 10</b><br>
-Author: Muhammad Jamil Tanoli - <span class="nowrap">Abbottabad, Pakistan</span><br>
-Email: mjamiltanoli.official@gmail.com<br>
-DOI: 10.5281/zenodo.24540167<br>
-<a href="https://doi.org/10.5281/zenodo.24540167">https://doi.org/10.5281/zenodo.24540167</a>
-</div>
-</div>
+    <p>
+        <span class="badge">DOI 10.5281/zenodo.24540167</span>
+    </p>
+</header>
+
+<main class="container">
+
+    <h3>Jacob Coxon - Public Resignation Statement - 9 September 2026</h3>
+
+    <p>
+        On 9 September 2026, Jacob Coxon publicly announced his
+        resignation from Anthropic and raised concerns about the
+        direction and safety of advanced artificial intelligence.
+        This Chapter presents his public statement as a claim
+        for consideration and independent assessment.
+    </p>
+
+    <div class="proof-box">
+
+        <b>REFERENCE - Original Public Post on X:</b><br><br>
+
+        <b>Jacob Coxon - @hilbertspaess</b><br><br>
+
+        "I resigned from Anthropic today. I spent the last three
+        years doing pretraining research at both OpenAI and
+        Anthropic. Neither company is acting responsibly. They
+        are racing straight to self-improving superintelligence
+        and gambling with our lives."<br><br>
+
+        <b>Date:</b> 9 September 2026<br>
+        <b>Time:</b> 12:04 AM UTC (5:04 AM Pakistan Time)<br><br>
+
+        <b>Original source:</b><br>
+        <a class="source-link"
+           href="https://x.com/hilbertspaess/status/2097476196791709843"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Jacob Coxon's original X post
+        </a>
+
+        <br><br>
+
+        <b>Additional reporting:</b><br>
+        <a class="source-link"
+           href="https://www.axios.com/2026/09/09/anthropic-researcher-ai-warning-interview"
+           target="_blank"
+           rel="noopener noreferrer">
+            Axios - 9 September 2026
+        </a>
+        <br>
+
+        <a class="source-link"
+           href="https://www.wired.com/story/anthropic-researcher-quits-jacob-coxon-ai-fears-humanity/"
+           target="_blank"
+           rel="noopener noreferrer">
+            WIRED - 9 September 2026
+        </a>
+
+        <br><br>
+
+        <b>Verification note:</b>
+        The original post and its public wording are cited above.
+        Media reports also discuss Coxon's resignation and research
+        background. This Doctrine does not independently verify
+        every detail of his employment history. Social media
+        engagement figures are not reproduced because they change
+        over time and may differ between captured records.
+
+    </div>
+
+    <p>
+        In his public statement, Coxon said that he had spent
+        three years doing pretraining research at OpenAI and
+        Anthropic. He expressed the view that leading AI
+        laboratories were moving too quickly toward
+        self-improving superintelligence without adequate
+        safeguards.
+    </p>
+
+    <p>
+        His statement raised a serious question: how should
+        researchers, companies, governments, and international
+        institutions respond when people working inside advanced
+        AI development publicly warn about potential risks?
+    </p>
+
+    <div class="quote">
+        "According to his public statement, he announced his
+        resignation and warned that the development of
+        self-improving superintelligence could create serious
+        risks for humanity."
+    </div>
+
+    <h3>Institutional Response and Accountability</h3>
+
+    <p>
+        Whether institutions responded adequately to this warning
+        remains a matter for evidence-based public discussion.
+        This Doctrine argues that such warnings deserve serious,
+        neutral consideration under applicable international law.
+    </p>
+
+    <p>
+        AI is economically valuable. AI is powerful. Its
+        development and governance therefore raise important
+        questions about public safety, accountability, and
+        international responsibility.
+    </p>
+
+    <p>
+        This is why this Doctrine exists: not to attack any
+        individual or institution, but to propose a legal
+        framework in which no single company, no single
+        laboratory, and no single system can make decisions
+        affecting humanity without appropriate safeguards,
+        oversight, and accountability.
+    </p>
+
+    <h3>Conclusion</h3>
+
+    <p>
+        Jacob Coxon's resignation statement is presented here
+        as a publicly attributed statement for consideration.
+        Its warnings deserve neutral assessment, careful
+        examination, and informed public discussion.
+    </p>
+
+    <p>
+        This Chapter records the public statement and identifies
+        its relevance to the wider debate on AI safety and
+        international governance. It is submitted for the
+        consideration of the United Nations, the International
+        Court of Justice, and all humanity. This reference does
+        not imply that any institution has endorsed or formally
+        considered this proposal.
+    </p>
+
+    <!-- CHAPTER NAVIGATION -->
+
+    <nav class="serial-wrap" aria-label="Volume 1 chapter navigation">
+
+        <p class="serial-title">
+            <b>V77 - VOLUME 1 - 10 CHAPTERS</b>
+        </p>
+
+        <a class="ch-btn" href="Chapter1.html">Chapter 1</a>
+        <a class="ch-btn" href="Chapter2.html">Chapter 2</a>
+        <a class="ch-btn" href="Chapter3.html">Chapter 3</a>
+        <a class="ch-btn" href="Chapter4.html">Chapter 4</a>
+
+        <a class="ch-active"
+           href="Chapter5.html"
+           aria-current="page">
+            <b>Chapter 5 - YOU ARE HERE - The Whistleblower</b>
+        </a>
+
+        <a class="ch-btn" href="Chapter6.html">Chapter 6</a>
+        <a class="ch-btn" href="Chapter7.html">Chapter 7</a>
+        <a class="ch-btn" href="Chapter8.html">Chapter 8</a>
+        <a class="ch-btn" href="Chapter9.html">Chapter 9</a>
+        <a class="ch-btn" href="Chapter10.html">Chapter 10</a>
+
+        <a class="ch-btn"
+           href="index.html"
+           style="text-align:center;background:#fff;">
+            <b>Back To Home - The Jamil Doctrine V77</b>
+        </a>
+
+        <p style="text-align:center;font-size:14px;">
+            Chapter 5 of 10 - The Whistleblower
+        </p>
+
+    </nav>
+
+</main>
+
+<footer class="footer">
+
+    <b>V77 - VOLUME 1 - CHAPTER 5 OF 10</b><br>
+
+    Author: Muhammad Jamil Tanoli -
+    <span class="nowrap">Abbottabad, Pakistan</span><br>
+
+    Email: mjamiltanoli.official@gmail.com<br>
+
+    DOI: 10.5281/zenodo.24540167<br>
+
+    <a href="https://doi.org/10.5281/zenodo.24540167"
+       target="_blank"
+       rel="noopener noreferrer">
+        https://doi.org/10.5281/zenodo.24540167
+    </a>
+
+</footer>
+
 </body>
 </html>
