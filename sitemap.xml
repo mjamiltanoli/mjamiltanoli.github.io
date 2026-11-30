@@ -1,8 +1,60 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://mjamiltanoli.github.io/</loc>
-    <lastmod>2026-11-23</lastmod>
     <priority>1.00</priority>
   </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter1.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter2.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter3.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter4.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter5.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter6.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter7.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter8.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter9.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://mjamiltanoli.github.io/Chapter10.html</loc>
+    <priority>0.80</priority>
+  </url>
+
 </urlset>
