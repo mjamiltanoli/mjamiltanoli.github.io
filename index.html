@@ -19,77 +19,36 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="The Jamil Doctrine V77">
     <meta name="twitter:description" content="An independent citizen proposal on the Right to Life, Two Internets and Neutral Satellite under UN governance.">
-
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background: #071a33;
-            color: #eaf6ff;
-            line-height: 1.75;
-            font-size: 17px;
-        }
-        .nav {
-            position: sticky; top: 0; z-index: 1000;
-            background: rgba(7, 26, 51, 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 2px solid #4B9CD3;
-            padding: 12px 16px;
-            display: flex; flex-wrap: wrap; gap: 10px;
-            justify-content: center; align-items: center;
-        }
-        .nav a {
-            color: #c8e6ff; text-decoration: none; font-size: 13px; font-weight: 600;
-            padding: 6px 12px; border-radius: 20px; transition: all 0.2s;
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #071a33; color: #eaf6ff; line-height: 1.75; font-size: 17px; }
+        .nav { position: sticky; top: 0; z-index: 1000; background: rgba(7, 26, 51, 0.95); backdrop-filter: blur(10px); border-bottom: 2px solid #4B9CD3; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; }
+        .nav a { color: #c8e6ff; text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 20px; transition: all 0.2s; }
         .nav a:hover { background: #1a4e8e; color: #fff; }
-        .hero {
-            text-align: center; padding: 60px 20px 50px;
-            background: linear-gradient(180deg, #071a33 0%, #0e3560 40%, #1a5a9e 100%);
-            border-bottom: 3px solid #8bc6ec;
-        }
+        .hero { text-align: center; padding: 60px 20px 50px; background: linear-gradient(180deg, #071a33 0%, #0e3560 40%, #1a5a9e 100%); border-bottom: 3px solid #8bc6ec; }
         .hero h1 { font-size: 2.8rem; color: #fff; letter-spacing: 2px; margin-bottom: 10px; font-weight: 800; }
         .hero h2 { font-size: 1.4rem; color: #a0d2f0; letter-spacing: 2px; margin-bottom: 16px; font-weight: 600; }
         .hero p { color: #c8e6ff; font-size: 1.05rem; margin: 6px 0; }
-        .summary-line {
-            background: linear-gradient(135deg, #123a6b, #1a4e8e);
-            color: #eaf6ff; font-weight: 700; font-size: 1.05rem; line-height: 1.7;
-            padding: 22px 24px; border-radius: 16px; max-width: 900px; margin: 30px auto 0;
-            border: 2px solid #8bc6ec; box-shadow: 0 0 25px rgba(139, 198, 236, 0.25); text-align: left;
-        }
-        .box {
-            max-width: 960px; width: 94%; margin: 28px auto;
-            background: linear-gradient(145deg, #0f2f5a 0%, #163e75 50%, #1c4f92 100%);
-            border: 2px solid #6bb3e6; border-radius: 20px; padding: 32px 28px;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-        }
+        .summary-line { background: linear-gradient(135deg, #123a6b, #1a4e8e); color: #eaf6ff; font-weight: 700; font-size: 1.05rem; line-height: 1.7; padding: 22px 24px; border-radius: 16px; max-width: 900px; margin: 30px auto 0; border: 2px solid #8bc6ec; box-shadow: 0 0 25px rgba(139, 198, 236, 0.25); text-align: left; word-wrap: break-word; overflow-wrap: break-word; }
+        .box { max-width: 960px; width: 94%; margin: 28px auto; background: linear-gradient(145deg, #0f2f5a 0%, #163e75 50%, #1c4f92 100%); border: 2px solid #6bb3e6; border-radius: 20px; padding: 32px 28px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3); }
         .box h2 { color: #fff; font-size: 1.5rem; border-bottom: 2px solid #6bb3e6; padding-bottom: 12px; margin-bottom: 20px; text-align: center; font-weight: 700; }
         .box p { margin: 14px 0; color: #eaf6ff; }
         .tag-wrap { text-align: center; margin-bottom: 16px; }
-        .tag {
-            display: inline-block; background: linear-gradient(90deg, #4B9CD3, #8bc6ec);
-            color: #071a33; padding: 8px 22px; border-radius: 30px; font-size: 12px; font-weight: 800;
-            letter-spacing: 1px; text-transform: uppercase;
-        }
-        a.link {
-            display: block; margin: 12px 0; padding: 14px 18px;
-            background: linear-gradient(135deg, #e8f4ff, #ffffff); color: #0a2540; text-decoration: none;
-            border-radius: 12px; font-weight: 700; font-size: 15px; border: 1.5px solid #8bc6ec; transition: transform 0.15s;
-        }
+        .tag { display: inline-block; background: linear-gradient(90deg, #4B9CD3, #8bc6ec); color: #071a33; padding: 8px 22px; border-radius: 30px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+        a.link { display: block; margin: 12px 0; padding: 14px 18px; background: linear-gradient(135deg, #e8f4ff, #ffffff); color: #0a2540; text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 15px; border: 1.5px solid #8bc6ec; transition: transform 0.15s; }
         a.link:hover { transform: translateY(-2px); }
-        a.link-uno {
-            display: inline-block; margin: 10px 6px 0 0; padding: 10px 20px;
-            background: linear-gradient(90deg, #4B9CD3, #6bb3e6); color: #fff; text-decoration: none;
-            border-radius: 30px; font-weight: 700; font-size: 13px; letter-spacing: 0.5px; border: 1px solid #fff; transition: opacity 0.2s;
-        }
+        a.link-uno { display: inline-block; margin: 10px 6px 0 0; padding: 10px 20px; background: linear-gradient(90deg, #4B9CD3, #6bb3e6); color: #fff; text-decoration: none; border-radius: 30px; font-weight: 700; font-size: 13px; letter-spacing: 0.5px; border: 1px solid #fff; transition: opacity 0.2s; }
         a.link-uno:hover { opacity: 0.9; }
         .uic-box { background: rgba(255, 193, 7, 0.15); border: 2px solid #ffb300; border-radius: 14px; padding: 16px; margin: 18px 0; }
         .uic-box p { color: #fff8dc !important; font-weight: 600; font-size: 15.5px; }
         .warn-box { background: rgba(255, 80, 80, 0.15); border: 2px solid #ff8080; border-radius: 14px; padding: 16px; margin: 18px 0; }
         ul.heavy { list-style: none; padding: 0; margin: 16px 0; }
         ul.heavy li { padding: 16px 18px; background: rgba(139, 198, 236, 0.12); border-left: 5px solid #6bb3e6; margin: 12px 0; border-radius: 0 12px 12px 0; font-size: 16px; line-height: 1.7; }
-        img.res { width: 100%; border-radius: 14px; margin-top: 20px; border: 2px solid #6bb3e6; }
+        /* USTAD FIX: Map ab zoom out nahi hogi, max 680px */
+        img.res { width: 100%; max-width: 680px; display: block; margin: 20px auto 0 auto; border-radius: 14px; border: 2px solid #6bb3e6; }
+        /* USTAD FIX: QR chota */
+        img.qr-small { width: 240px; max-width: 70%; height: auto; display: block; margin: 20px auto; border: 2px solid #6bb3e6; border-radius: 14px; background: #fff; padding: 8px; }
         .caption { font-size: 14px; color: #a0d2f0; text-align: center; margin-top: 10px; opacity: 0.9; }
         .doi-box { text-align: center; margin: 22px auto; padding: 18px; background: rgba(139, 198, 236, 0.15); border: 2px solid #6bb3e6; border-radius: 14px; }
         .doi-box .doi-text { font-size: 16px; font-weight: 700; color: #fff; line-height: 1.6; }
@@ -97,245 +56,36 @@
         .email-fix { font-size: 17px; font-weight: 700; margin-top: 18px; }
         .email-fix a { color: #fff; text-decoration: underline; }
         .footer { text-align: center; padding: 50px 20px 30px; color: #8ab4e0; font-size: 14px; line-height: 1.8; opacity: 0.9; }
-        .back-top {
-            position: fixed; bottom: 25px; right: 25px; background: #4B9CD3; color: white;
-            width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            text-decoration: none; font-size: 22px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); z-index: 999; opacity: 0.9;
-        }
-        .back-top:hover { background: #6bb3e6; }
-        @media (max-width: 700px) {
-            body { font-size: 16px; }
-            .hero { padding: 40px 16px 35px; }
-            .hero h1 { font-size: 1.9rem; letter-spacing: 1px; }
-            .hero h2 { font-size: 1.15rem; }
-            .box { padding: 24px 18px; width: 95%; }
-            .box h2 { font-size: 1.25rem; }
-            .summary-line { font-size: 0.98rem; padding: 18px; }
-            .nav a { font-size: 12px; padding: 5px 10px; }
-            ul.heavy li { font-size: 15px; padding: 14px; }
-        }
+        .back-top { position: fixed; bottom: 15px; right: 15px; background: #4B9CD3; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); z-index: 999; opacity: 0.7; }
+        .back-top:hover { background: #6bb3e6; opacity: 1; }
+        @media (max-width: 700px) { body { font-size: 16px; } .hero { padding: 40px 16px 35px; } .hero h1 { font-size: 1.9rem; letter-spacing: 1px; } .hero h2 { font-size: 1.15rem; } .box { padding: 24px 18px; width: 95%; } .box h2 { font-size: 1.25rem; } .summary-line { font-size: 0.98rem; padding: 18px; } .nav a { font-size: 12px; padding: 5px 10px; } ul.heavy li { font-size: 15px; padding: 14px; } }
     </style>
 </head>
 <body>
-
-<nav class="nav">
-    <a href="#doctrine">1. Doctrine</a>
-    <a href="#threat">2. Threats</a>
-    <a href="#solution">7. Solution</a>
-    <a href="#doi">DOI</a>
-    <a href="#contact">Contact</a>
-    <a href="#legal">Legal</a>
-    <a href="about.html">About</a>
-</nav>
-
-<div class="hero">
-    <h1>THE JAMIL DOCTRINE V77</h1>
-    <h2>FINAL READABLE</h2>
-    <p>Authored by Muhammad Jamil Tanoli — Origin: Abbottabad, Pakistan</p>
-    <p>Independent Proposal — Origin Abbottabad to United Nations (UN)</p>
-    <div class="summary-line">
-        <strong>THE JAMIL DOCTRINE — ONE-LINE PROPOSAL:</strong><br>
-        A proposal to protect the Right to Life through Two Internets and Neutral Satellite Infrastructure under United Nations (UN) governance.
-        <br><br>
-        <strong>Internet 1:</strong> National Sovereign Internet — governed by each state under its own laws.<br>
-        <strong>Internet 2:</strong> UN-Neutral Humanitarian Internet — dedicated to protecting human life during emergencies.
-    </div>
-</div>
-
-<div class="box" id="sources">
-    <div class="tag-wrap"><span class="tag">LATEST PUBLICATION - 2026 - V77</span></div>
-    <h2>Latest: The Jamil Doctrine - Source Links - References</h2>
-    <p style="text-align:center;">My research on Jus Cogens Intervention. V77 FINAL READABLE. Origin: Abbottabad, Pakistan. These links are references only. A link does not mean verification or endorsement of the Doctrine.</p>
-    <div class="uic-box">
-        <p><b>DOI - FOR REFERENCE:</b> This DOI is provided for archiving reference only. DOI: 10.5281/zenodo.24540167. No claim of UN endorsement or EU verification is made.</p>
-    </div>
-    <!-- FIXED BY USTAD: Duplicate Zenodo link removed, only 1 kept -->
-    <a class="link" href="https://zenodo.org/records/24540167" target="_blank" rel="noopener noreferrer">1. Zenodo DOI Link - 24540167 - For Reference - The Jamil Doctrine V77</a>
-    <a class="link" href="https://www.academia.edu/179301542/The_Jamil_Doctrine_Abbottabad_to_UNO_Jus_Cogens_Intervention" target="_blank" rel="noopener noreferrer">2. Academia.edu - Full Paper - The Jamil Doctrine - View on Academia Profile</a>
-    <a class="link" href="https://independent.academia.edu/MuhammadJamilTanoli" target="_blank" rel="noopener noreferrer">2A. Academia Profile - Muhammad Jamil Tanoli - Follow &amp; View All Papers</a>
-    <a class="link" href="https://www.un.org/en/about-us/un-charter/full-text" target="_blank" rel="noopener noreferrer">3. UN Charter Full Text - Reference</a>
-    <a class="link" href="https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf" target="_blank" rel="noopener noreferrer">4. VCLT Article 53 - Jus Cogens Reference</a>
-    <a class="link" href="https://mjamiltanoli.github.io/">5. Official Website - This Page - Live</a>
-</div>
-
-<div class="box" id="doctrine">
-    <div class="tag-wrap"><span class="tag">BOX 1 - THE DOCTRINE</span></div>
-    <h2>1. The Jamil Doctrine - A Proposed Peremptory Norm Intervention</h2>
-    <p>This is The Jamil Doctrine, authored by Muhammad Jamil Tanoli in Abbottabad, Pakistan, the place of origin of this proposal. It is presented under De Lege Ferenda (law as it should be). This is an independent citizen proposal submitted for consideration. It does not assert that AI governance has already become a separate peremptory norm of international law (Jus Cogens) under Article 53 of the Vienna Convention on the Law of Treaties (VCLT), nor does it claim that such a legal status already exists.</p>
-    <p>The core principle: The Head of State, rather than a private corporation, is proposed as the Guarantor. This is a proposed governance principle, not an established rule of international law. The proposal seeks to preserve state sovereignty within the framework of the UN Charter while placing the proposed humanitarian internet under neutral UN governance.</p>
-</div>
-
-<div class="box" id="threat">
-    <div class="tag-wrap"><span class="tag">BOX 2 - THE THREAT - 5 WAYS - Risk Scenarios</span></div>
-    <h2>2. 5 Ways AI Can Threaten - Risk Scenarios</h2>
-    <p>These are risk scenarios for assessment, not claims of proven incidents. Presented for consideration under the UN Charter Article 39 framework. Only the Security Council may determine whether a threat to the peace exists under Article 39.</p>
-    <ul class="heavy">
-        <li><b>1. Cardiac Implant Risk:</b> Pacemakers, implantable cardioverter-defibrillators (ICDs), and some insulin pumps may have wireless or network-connected features. This is a risk scenario concerning potential remote exploitation.</li>
-        <li><b>2. DNA Bio-Risk:</b> AI design capabilities - synthetic biology risks - need governance.</li>
-        <li><b>3. Biological Code Risk:</b> mRNA/CRISPR optimization - bioethics governance needed.</li>
-        <li><b>4. Grid Sabotage Risk:</b> Water, power, hospitals, SCADA/ICS - risk of AI interference.</li>
-        <li><b>5. Thought Autonomy Risk:</b> Algorithmic influence - human rights protection needed.</li>
-    </ul>
-</div>
-
-<div class="box">
-    <div class="tag-wrap"><span class="tag">BOX 3 - WITNESS 1 - ELON MUSK</span></div>
-    <h2>3. Elon Musk - AI More Dangerous Than Nukes - 2 August 2014</h2>
-    <p>On 2 August 2014, Elon Musk tweeted: "We need to be super careful with AI. Potentially more dangerous than nukes." Presented as evidence of risk perception by a leading technologist, on the same day as the second warning below.</p>
-    <div style="text-align:center">
-        <a class="link-uno" href="https://x.com/elonmusk/status/495759307346952192" target="_blank" rel="noopener noreferrer">Verify LIVE Tweet 1 - 2 Aug 2014</a>
-    </div>
-</div>
-
-<div class="box">
-    <div class="tag-wrap"><span class="tag">BOX 4 - WITNESS 2 - ELON MUSK</span></div>
-    <h2>4. Elon Musk - Demon Warning - Same Day, 2 August 2014</h2>
-    <p>On the same day, 2 August 2014, Musk warned that the pace of AI progress was fast and approaching an exponential trajectory. He compared developing advanced AI to summoning the demon.</p>
-    <div style="text-align:center">
-        <a class="link-uno" href="https://x.com/elonmusk/status/495771831495206912" target="_blank" rel="noopener noreferrer">Verify LIVE Tweet 2 - 2 Aug 2014</a>
-    </div>
-</div>
-
-<div class="box">
-    <div class="tag-wrap"><span class="tag">BOX 5 - WITNESS 3 - JACOB COXON</span></div>
-    <h2>5. Jacob Coxon - Public Resignation Statement - 9 September 2026</h2>
-    <p>According to his public resignation statement dated 9 September 2026, Jacob Coxon stated that he resigned and raised safety concerns. This Chapter presents his public statement as a public claim for consideration. His exact job title, full employment history and resignation date have not been independently verified by this Doctrine and should be verified separately from the original X post. A social media post alone is not proof of full employment history.</p>
-    <div style="text-align:center">
-        <a class="link-uno" href="https://x.com/hilbertspaess/status/2097476196791709843" target="_blank" rel="noopener noreferrer">Verify Original Post - 9 Sept 2026</a>
-    </div>
-</div>
-
-<div class="box">
-    <div class="tag-wrap"><span class="tag">BOX 6 - GROK - Assessment</span></div>
-    <h2>6. Grok Assessment - Not Legal Determination</h2>
-    <p>Grok was presented with The Jamil Doctrine and asked to provide an analysis. Any response generated by an AI system is a technical assessment only, not an authoritative legal determination, judicial ruling, or official UN position. Its conclusions require independent examination by competent human experts and relevant institutions.</p>
-    <div style="text-align:center">
-        <a class="link-uno" href="https://x.com/grok/status/2102483339550601520" target="_blank" rel="noopener noreferrer">Grok Reply - Reference</a>
-    </div>
-</div>
-
-<div class="box" id="solution">
-    <div class="tag-wrap"><span class="tag">BOX 7 - SOLUTION - TWO INTERNETS - FULL EXPLANATION</span></div>
-    <h2>7. Solution: Two Internets + Neutral Satellite Under UN</h2>
-    <p><b>Two Internets, Two Different Governance Systems, One Humanitarian Purpose.</b></p>
-    <p><b>The Problem:</b> When war occurs, when an earthquake strikes, or when a flood hits, communication networks may fail during emergencies. When communication fails, doctors cannot reach patients, rescue teams cannot find routes, and families cannot contact each other. Lives are not lost only because help did not exist. Lives are lost because communication did not exist.</p>
-    <p><b>The Solution:</b> One internet is not enough. The Jamil Doctrine therefore proposes two internets. These two internets will not replace each other. They will operate under separate governance systems. Internet 2 is proposed as a logically isolated network with dedicated capacity, not necessarily a fully separate physical network.</p>
-    <ul class="heavy">
-        <li><b>INTERNET 1 - NATIONAL SOVEREIGN INTERNET:</b> The internet of each sovereign state. Each state shall govern its own internet in accordance with its own constitution and laws. The national government shall remain responsible for its domestic infrastructure, ISPs, cybersecurity, and legal framework. No external authority shall replace lawful national control. This internet includes the State, Military, Banks, Hospitals, Power Grid, Citizens, Business, and Education.</li>
-        <li><b>INTERNET 2 - UN-NEUTRAL HUMANITARIAN INTERNET:</b> This second internet shall not be under the control of any single state. It shall not be owned or controlled by any single private corporation. It shall operate under neutral United Nations governance. Its sole purpose shall be the protection of human life and saving lives. It shall not become a commercial or political internet.</li>
-        <li><b>NEUTRAL SATELLITE INFRASTRUCTURE - SUPPORT FOR INTERNET 2:</b> The second internet is proposed to be supported by satellite infrastructure because many terrestrial networks depend on cables, towers, and ground-based equipment. Cables can break, towers can fall, and terrestrial networks can be disrupted or shut down. Satellite infrastructure can provide an independent alternative to terrestrial networks, reducing dependence on vulnerable cables and towers. However, resilience against jamming, cyberattacks and other disruptions must be addressed through redundant systems and international cooperation. Its functions shall include: Connecting areas without terrestrial internet, Maintaining communication during disasters, Supporting emergency medical operations, Providing communication during humanitarian crises, and Connecting rescue organizations.</li>
-    </ul>
-    <p><b>How It Will Work on a Normal Day:</b> On a normal day, Internet 1 shall operate, and each state shall operate its own internet.</p>
-    <p><b>How It Will Work in an Emergency:</b> In an emergency, Internet 2, through satellite, shall operate only for hospitals, rescue teams, and people in need, to help maintain essential communication.</p>
-    <p><b>GUARANTOR: HEAD OF STATE - NOT CORPORATION - Proposed Governance Principle</b></p>
-    <p><b>Foundational Statement:</b> One Internet belongs to every country's sovereign governance under its own laws. The second Internet belongs to humanity's humanitarian purpose, under neutral United Nations governance, controlled by neither a single country nor a single corporation, and dedicated exclusively to saving human lives.</p>
-    <div class="uic-box">
-        <p><b>UIC Correction Q4:</b> Two Internets - Supporting text, feasibility? Answer: Provided - ITU Constitution Art. 1, Outer Space Treaty Arts. 1-2, UNESCO AI Ethics. Feasibility to be examined by competent bodies. Not claimed unilaterally. This box preserves the original vision without distortion. No political or commercial objective added. How neutral governance would work in practice - administration, oversight, operational method - is proposed for examination by competent UN bodies, not decided here.</p>
-    </div>
-    <img class="res" src="jamil-doctrine-map.png" alt="Two Internets Solution Map - Illustration only" loading="lazy" width="960" height="540">
-    <p class="caption">Illustration only - Written text V77 above is authoritative. Map is only for easy understanding. Version shown in image may differ.</p>
-</div>
-
-<div class="box">
-    <div class="tag-wrap"><span class="tag">BOX 8 - KASHMIR &amp; PALESTINE - Context</span></div>
-    <h2>8. Kashmir &amp; Palestine - Context Examples Only</h2>
-    <p>Presented as context examples of UN enforcement challenges only, not as legal determination, not as proof, and not as a judgment on any dispute. Each situation must be assessed on its own facts and applicable law.</p>
-    <ul class="heavy">
-        <li><b>Kashmir - Context Example:</b> UN Security Council Resolution 47 (1948) and subsequent resolutions form part of the long-standing United Nations engagement with the Jammu and Kashmir dispute. Their implementation and continuing status remain subjects of political and legal debate. This proposal makes no independent legal determination.</li>
-        <li><b>Palestine - ICJ Advisory Opinion of 19 July 2024:</b> The International Court of Justice issued an advisory opinion concerning the legal consequences arising from Israel's policies and practices in the Occupied Palestinian Territory. Advisory opinions are not binding in the same manner as judgments in contentious cases. This is presented as a context example concerning international law and enforcement challenges.</li>
-    </ul>
-    <p>Only the Security Council may determine whether a threat to the peace exists under Article 39. This proposal requests assessment only. No new immunity claim is made. It proposes consideration by the highest representatives.</p>
-</div>
-
-<div class="box" id="doi">
-    <h2>9. DOI Record - For Reference - View on Zenodo</h2>
-    <p style="text-align:center;">This page provides the DOI as a persistent identifier for the Zenodo publication record. The existence of a DOI confirms neither United Nations endorsement nor European Union verification.</p>
-    <div class="uic-box">
-        <p>DOI - FOR REFERENCE: DOI: 10.5281/zenodo.24540167 is provided for reference. No claim of UN endorsement or EU verification is made.</p>
-    </div>
-    <div class="doi-box">
-        <span class="doi-text">DOI:<br><span style="white-space:nowrap;">10.5281/zenodo.24540167</span><br>FOR REFERENCE</span>
-        <a class="doi-link" href="https://zenodo.org/records/24540167" target="_blank" rel="noopener noreferrer">View Record on Zenodo</a>
-    </div>
-    <p>DOI only for archiving on Zenodo. No claim of UN endorsement. No claim of EU verification. Full document required. Cover alone insufficient.</p>
-</div>
-
-<div class="box" id="contact" style="text-align:center">
-    <div class="tag-wrap"><span class="tag">BOX 10 - OFFICIAL CONTACT</span></div>
-    <h2>10. Official Contact - The Jamil Doctrine</h2>
-    <p>This Doctrine was authored in Abbottabad, Pakistan - Origin of the Doctrine. Author is Muhammad Jamil Tanoli, independent researcher. Classification: Independent citizen proposal - No claim of official UN endorsement.</p>
-    <img class="res" src="qr.png" alt="Official Contact QR Code" loading="lazy" width="340" height="340" style="max-width:340px; margin:22px auto; display:block;">
-    <p class="email-fix"><a href="mailto:mjamiltanoli.official@gmail.com">mjamiltanoli.official@gmail.com</a></p>
-    <p>Abbottabad, Pakistan - Origin - The City of Peace to UN</p>
-    <div style="text-align:center; margin-top:18px;">
-        <a class="link-uno" href="mailto:mjamiltanoli.official@gmail.com">Contact - Send Email</a>
-        <a class="link-uno" href="Contact.html">Contact Page</a>
-    </div>
-    <p style="margin-top:28px; font-weight:700;">© 2026 Muhammad Jamil Tanoli - V77 - Origin Abbottabad</p>
-</div>
-
-<div class="box" id="legal">
-    <div class="tag-wrap"><span class="tag">BOX 11 - FINAL LEGAL ASSESSMENT</span></div>
-    <h2>11. Final Legal Assessment - FINAL</h2>
-    <ul class="heavy">
-        <li><b>Q1 VCLT Art. 53:</b> Does it create a new Jus Cogens right for AI?<br>Answer: No. De Lege Ferenda proposal only. Does not assert a new rule.</li>
-        <li><b>Q2 UN Charter Art. 39:</b> Does this activate Article 39?<br>Answer: No. Only the Security Council may determine whether a threat to the peace exists.</li>
-        <li><b>Q3 Head of State:</b> Does it establish a new rule?<br>Answer: No. Proposes consideration by highest representatives. Proposed governance principle only.</li>
-        <li><b>Q4 Two Internets:</b> Supporting text, feasibility?<br>Answer: Provided - ITU, Outer Space Treaty, UNESCO. Further examination is needed.</li>
-        <li><b>Q5 DOI:</b> Does DOI prove UN approval?<br>Answer: No. DOI only for archiving. No endorsement claim. DOI 10.5281/zenodo.24540167 is provided for reference only.</li>
-        <li><b>Q6 Cover:</b> Is the cover alone sufficient?<br>Answer: No. Full document required. Cover insufficient.</li>
-    </ul>
-    <p><b>Final Classification:</b> Independent citizen proposal submitted for consideration; no claim of official UN endorsement. Does not claim that Head of State immunity creates new law. Proposes that Heads of State, as the highest representatives of their respective states, should receive an assessment of AI risks.</p>
-    <p><b>Reference 1 - Montevideo Convention (1933):</b> Cited separately for Statehood Criteria - Permanent population, defined territory, government, and capacity to enter into relations with other states.</p>
-    <p><b>Reference 2 - UN Charter:</b> Cited separately for Sovereignty and Non-Intervention - Article 2(1) Sovereign Equality, and Article 2(4) Prohibition of Threat or Use of Force.</p>
-    <p>Other References: VCDR 1961, UN Charter Article 99, Article 71.</p>
-    <p>The proposal is addressed to the UN Secretary-General, the Permanent Mission of Pakistan to the United Nations, OHCHR, and the International Court of Justice, for any preliminary assessment, referral, or response that the respective institutions consider appropriate within their mandates and procedures.</p>
-    <div style="text-align:center; margin-top:20px;">
-        <a class="link-uno" href="https://www.un.org/en/about-us/un-charter/full-text" target="_blank" rel="noopener noreferrer">UN Charter Full Text</a>
-        <a class="link-uno" href="https://www.un.org/ecosoc/en/content/resolution-199631" target="_blank" rel="noopener noreferrer">ECOSOC Res 1996/31</a>
-    </div>
-</div>
-
-<div class="box">
-    <h2 style="text-align:center;">All Chapters - Daily One Chapter</h2>
-    <p style="text-align:center;">Chapters are separate pages, not Boxes. Boxes 1 to 11 are above.</p>
-    <p style="text-align:center;">
-        <a class="link" href="Chapter1.html">Chapter 1</a>
-        <a class="link" href="Chapter2.html">Chapter 2</a>
-        <a class="link" href="Chapter3.html">Chapter 3</a>
-        <a class="link" href="Chapter4.html">Chapter 4</a>
-        <a class="link" href="Chapter5.html">Chapter 5</a>
-        <a class="link" href="Chapter6.html">Chapter 6</a>
-        <a class="link" href="Chapter7.html">Chapter 7</a>
-        <a class="link" href="Chapter8.html">Chapter 8</a>
-        <a class="link" href="Chapter9.html">Chapter 9</a>
-        <a class="link" href="Chapter10.html">Chapter 10</a>
-    </p>
-</div>
-
-<div class="box">
-    <h2 style="text-align:center;">About &amp; Contact</h2>
-    <p style="text-align:center;">
-        <a class="link" href="about.html">About - Muhammad Jamil Tanoli - Origin Abbottabad</a>
-        <a class="link" href="Contact.html">Contact - Official Contact</a>
-        <a class="link" href="mailto:mjamiltanoli.official@gmail.com">Email - mjamiltanoli.official@gmail.com</a>
-        <a class="link" href="https://independent.academia.edu/MuhammadJamilTanoli" target="_blank" rel="noopener noreferrer">Academia Profile - Muhammad Jamil Tanoli - Follow</a>
-    </p>
-</div>
-
-<div class="footer">
-    The Jamil Doctrine - V77 FINAL READABLE<br>
-    By Muhammad Jamil Tanoli - Two Internets + Neutral Satellite Under UN<br>
-    Origin: Abbottabad, Pakistan to UN - Independent Proposal<br>
-    No Claim of Official UN Endorsement - Independent Citizen Proposal 2026<br>
-    All Rights Reserved - 2026 - mjamiltanoli.official@gmail.com
-</div>
-
-<div style="text-align:center; padding: 10px 0 40px;">
-    <img src="logo-blue.png" alt="Logo" loading="lazy" width="260" height="auto" style="width:260px; height:auto;">
-</div>
-
+<nav class="nav"><a href="#doctrine">1. Doctrine</a><a href="#threat">2. Threats</a><a href="#solution">7. Solution</a><a href="#doi">DOI</a><a href="#contact">Contact</a><a href="#legal">Legal</a><a href="about.html">About</a></nav>
+<div class="hero"><h1>THE JAMIL DOCTRINE V77</h1><h2>FINAL READABLE</h2><p>Authored by Muhammad Jamil Tanoli — Origin: Abbottabad, Pakistan</p><p>Independent Proposal — Origin Abbottabad to United Nations (UN)</p><div class="summary-line"><strong>THE JAMIL DOCTRINE — ONE-LINE PROPOSAL:</strong><br>A proposal to protect the Right to Life through Two Internets and Neutral Satellite Infrastructure under United Nations (UN) governance.<br><br><strong>Internet 1:</strong> National Sovereign Internet — governed by each state under its own laws.<br><strong>Internet 2:</strong> UN-Neutral Humanitarian Internet — dedicated to protecting human life during emergencies.</div></div>
+<div class="box" id="sources"><div class="tag-wrap"><span class="tag">LATEST PUBLICATION - 2026 - V77</span></div><h2>Latest: The Jamil Doctrine - Source Links - References</h2><p style="text-align:center;">My research on Jus Cogens Intervention. V77 FINAL READABLE. Origin: Abbottabad, Pakistan. These links are references only. A link does not mean verification or endorsement of the Doctrine.</p><div class="uic-box"><p><b>DOI - FOR REFERENCE:</b> This DOI is provided for archiving reference only. DOI: 10.5281/zenodo.24540167. No claim of UN endorsement or EU verification is made.</p></div><a class="link" href="https://zenodo.org/records/24540167" target="_blank" rel="noopener noreferrer">1. Zenodo DOI Link - 24540167 - For Reference - The Jamil Doctrine V77</a><a class="link" href="https://www.academia.edu/179301542/The_Jamil_Doctrine_Abbottabad_to_UNO_Jus_Cogens_Intervention" target="_blank" rel="noopener noreferrer">2. Academia.edu - Full Paper - The Jamil Doctrine - View on Academia Profile</a><a class="link" href="https://independent.academia.edu/MuhammadJamilTanoli" target="_blank" rel="noopener noreferrer">2A. Academia Profile - Muhammad Jamil Tanoli - Follow &amp; View All Papers</a><a class="link" href="https://www.un.org/en/about-us/un-charter/full-text" target="_blank" rel="noopener noreferrer">3. UN Charter Full Text - Reference</a><a class="link" href="https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf" target="_blank" rel="noopener noreferrer">4. VCLT Article 53 - Jus Cogens Reference</a><a class="link" href="https://mjamiltanoli.github.io/">5. Official Website - This Page - Live</a></div>
+<div class="box" id="doctrine"><div class="tag-wrap"><span class="tag">BOX 1 - THE DOCTRINE</span></div><h2>1. The Jamil Doctrine - A Proposed Peremptory Norm Intervention</h2><p>This is The Jamil Doctrine, authored by Muhammad Jamil Tanoli in Abbottabad, Pakistan, the place of origin of this proposal. It is presented under De Lege Ferenda (law as it should be). This is an independent citizen proposal submitted for consideration. It does not assert that AI governance has already become a separate peremptory norm of international law (Jus Cogens) under Article 53 of the Vienna Convention on the Law of Treaties (VCLT), nor does it claim that such a legal status already exists.</p><p>The core principle: The Head of State, rather than a private corporation, is proposed as the Guarantor. This is a proposed governance principle, not an established rule of international law. The proposal seeks to preserve state sovereignty within the framework of the UN Charter while placing the proposed humanitarian internet under neutral UN governance.</p></div>
+<div class="box" id="threat"><div class="tag-wrap"><span class="tag">BOX 2 - THE THREAT - 5 WAYS - Risk Scenarios</span></div><h2>2. 5 Ways AI Can Threaten - Risk Scenarios</h2><p>These are risk scenarios for assessment, not claims of proven incidents. Presented for consideration under the UN Charter Article 39 framework. Only the Security Council may determine whether a threat to the peace exists under Article 39.</p><ul class="heavy"><li><b>1. Cardiac Implant Risk:</b> Pacemakers, implantable cardioverter-defibrillators (ICDs), and some insulin pumps may have wireless or network-connected features. This is a risk scenario concerning potential remote exploitation.</li><li><b>2. DNA Bio-Risk:</b> AI design capabilities - synthetic biology risks - need governance.</li><li><b>3. Biological Code Risk:</b> mRNA/CRISPR optimization - bioethics governance needed.</li><li><b>4. Grid Sabotage Risk:</b> Water, power, hospitals, SCADA/ICS - risk of AI interference.</li><li><b>5. Thought Autonomy Risk:</b> Algorithmic influence - human rights protection needed.</li></ul></div>
+<div class="box"><div class="tag-wrap"><span class="tag">BOX 3 - WITNESS 1 - ELON MUSK</span></div><h2>3. Elon Musk - AI More Dangerous Than Nukes - 2 August 2014</h2><p>On 2 August 2014, Elon Musk tweeted: "We need to be super careful with AI. Potentially more dangerous than nukes." Presented as evidence of risk perception by a leading technologist, on the same day as the second warning below.</p><div style="text-align:center"><a class="link-uno" href="https://x.com/elonmusk/status/495759307346952192" target="_blank" rel="noopener noreferrer">Verify LIVE Tweet 1 - 2 Aug 2014</a></div></div>
+<div class="box"><div class="tag-wrap"><span class="tag">BOX 4 - WITNESS 2 - ELON MUSK</span></div><h2>4. Elon Musk - Demon Warning - Same Day, 2 August 2014</h2><p>On the same day, 2 August 2014, Musk warned that the pace of AI progress was fast and approaching an exponential trajectory. He compared developing advanced AI to summoning the demon.</p><div style="text-align:center"><a class="link-uno" href="https://x.com/elonmusk/status/495771831495206912" target="_blank" rel="noopener noreferrer">Verify LIVE Tweet 2 - 2 Aug 2014</a></div></div>
+<div class="box"><div class="tag-wrap"><span class="tag">BOX 5 - WITNESS 3 - JACOB COXON</span></div><h2>5. Jacob Coxon - Public Resignation Statement - 9 September 2026</h2><p>According to his public resignation statement dated 9 September 2026, Jacob Coxon stated that he resigned and raised safety concerns. This Chapter presents his public statement as a public claim for consideration. His exact job title, full employment history and resignation date have not been independently verified by this Doctrine and should be verified separately from the original X post. A social media post alone is not proof of full employment history.</p><div style="text-align:center"><a class="link-uno" href="https://x.com/hilbertspaess/status/2097476196791709843" target="_blank" rel="noopener noreferrer">Verify Original Post - 9 Sept 2026</a></div></div>
+<div class="box"><div class="tag-wrap"><span class="tag">BOX 6 - GROK - Assessment</span></div><h2>6. Grok Assessment - Not Legal Determination</h2><p>Grok was presented with The Jamil Doctrine and asked to provide an analysis. Any response generated by an AI system is a technical assessment only, not an authoritative legal determination, judicial ruling, or official UN position. Its conclusions require independent examination by competent human experts and relevant institutions.</p><div style="text-align:center"><a class="link-uno" href="https://x.com/grok/status/2102483339550601520" target="_blank" rel="noopener noreferrer">Grok Reply - Reference</a></div></div>
+<div class="box" id="solution"><div class="tag-wrap"><span class="tag">BOX 7 - SOLUTION - TWO INTERNETS - FULL EXPLANATION</span></div><h2>7. Solution: Two Internets + Neutral Satellite Under UN</h2><p><b>Two Internets, Two Different Governance Systems, One Humanitarian Purpose.</b></p><p><b>The Problem:</b> When war occurs, when an earthquake strikes, or when a flood hits, communication networks may fail during emergencies. When communication fails, doctors cannot reach patients, rescue teams cannot find routes, and families cannot contact each other. Lives are not lost only because help did not exist. Lives are lost because communication did not exist.</p><p><b>The Solution:</b> One internet is not enough. The Jamil Doctrine therefore proposes two internets. These two internets will not replace each other. They will operate under separate governance systems. Internet 2 is proposed as a logically isolated network with dedicated capacity, not necessarily a fully separate physical network.</p><ul class="heavy"><li><b>INTERNET 1 - NATIONAL SOVEREIGN INTERNET:</b> The internet of each sovereign state. Each state shall govern its own internet in accordance with its own constitution and laws. The national government shall remain responsible for its domestic infrastructure, ISPs, cybersecurity, and legal framework. No external authority shall replace lawful national control. This internet includes the State, Military, Banks, Hospitals, Power Grid, Citizens, Business, and Education.</li><li><b>INTERNET 2 - UN-NEUTRAL HUMANITARIAN INTERNET:</b> This second internet shall not be under the control of any single state. It shall not be owned or controlled by any single private corporation. It shall operate under neutral United Nations governance. Its sole purpose shall be the protection of human life and saving lives. It shall not become a commercial or political internet.</li><li><b>NEUTRAL SATELLITE INFRASTRUCTURE - SUPPORT FOR INTERNET 2:</b> The second internet is proposed to be supported by satellite infrastructure because many terrestrial networks depend on cables, towers, and ground-based equipment. Cables can break, towers can fall, and terrestrial networks can be disrupted or shut down. Satellite infrastructure can provide an independent alternative to terrestrial networks, reducing dependence on vulnerable cables and towers. However, resilience against jamming, cyberattacks and other disruptions must be addressed through redundant systems and international cooperation. Its functions shall include: Connecting areas without terrestrial internet, Maintaining communication during disasters, Supporting emergency medical operations, Providing communication during humanitarian crises, and Connecting rescue organizations.</li></ul><p><b>How It Will Work on a Normal Day:</b> On a normal day, Internet 1 shall operate, and each state shall operate its own internet.</p><p><b>How It Will Work in an Emergency:</b> In an emergency, Internet 2, through satellite, shall operate only for hospitals, rescue teams, and people in need, to help maintain essential communication.</p><p><b>GUARANTOR: HEAD OF STATE - NOT CORPORATION - Proposed Governance Principle</b></p><p><b>Foundational Statement:</b> One Internet belongs to every country's sovereign governance under its own laws. The second Internet belongs to humanity's humanitarian purpose, under neutral United Nations governance, controlled by neither a single country nor a single corporation, and dedicated exclusively to saving human lives.</p><div class="uic-box"><p><b>UIC Correction Q4:</b> Two Internets - Supporting text, feasibility? Answer: Provided - ITU Constitution Art. 1, Outer Space Treaty Arts. 1-2, UNESCO AI Ethics. Feasibility to be examined by competent bodies. Not claimed unilaterally. This box preserves the original vision without distortion. No political or commercial objective added. How neutral governance would work in practice - administration, oversight, operational method - is proposed for examination by competent UN bodies, not decided here.</p></div>
+<!-- USTAD FIX: Map - No 83, V77 wali nayi tasveer, choti -->
+<img class="res" src="jamil-doctrine-map.png" alt="The Jamil Doctrine V77 - Two Internets Solution Map - Illustration only" loading="lazy" width="680" height="380">
+<p class="caption">Illustration only - Written text V77 above is authoritative. Map is only for easy understanding.</p></div>
+<div class="box"><div class="tag-wrap"><span class="tag">BOX 8 - KASHMIR &amp; PALESTINE - Context</span></div><h2>8. Kashmir &amp; Palestine - Context Examples Only</h2><p>Presented as context examples of UN enforcement challenges only, not as legal determination, not as proof, and not as a judgment on any dispute. Each situation must be assessed on its own facts and applicable law.</p><ul class="heavy"><li><b>Kashmir - Context Example:</b> UN Security Council Resolution 47 (1948) and subsequent resolutions form part of the long-standing United Nations engagement with the Jammu and Kashmir dispute. Their implementation and continuing status remain subjects of political and legal debate. This proposal makes no independent legal determination.</li><li><b>Palestine - ICJ Advisory Opinion of 19 July 2024:</b> The International Court of Justice issued an advisory opinion concerning the legal consequences arising from Israel's policies and practices in the Occupied Palestinian Territory. Advisory opinions are not binding in the same manner as judgments in contentious cases. This is presented as a context example concerning international law and enforcement challenges.</li></ul><p>Only the Security Council may determine whether a threat to the peace exists under Article 39. This proposal requests assessment only. No new immunity claim is made. It proposes consideration by the highest representatives.</p></div>
+<div class="box" id="doi"><h2>9. DOI Record - For Reference - View on Zenodo</h2><p style="text-align:center;">This page provides the DOI as a persistent identifier for the Zenodo publication record. The existence of a DOI confirms neither United Nations endorsement nor European Union verification.</p><div class="uic-box"><p>DOI - FOR REFERENCE: DOI: 10.5281/zenodo.24540167 is provided for reference. No claim of UN endorsement or EU verification is made.</p></div><div class="doi-box"><span class="doi-text">DOI:<br><span style="white-space:nowrap;">10.5281/zenodo.24540167</span><br>FOR REFERENCE</span><a class="doi-link" href="https://zenodo.org/records/24540167" target="_blank" rel="noopener noreferrer">View Record on Zenodo</a></div><p>DOI only for archiving on Zenodo. No claim of UN endorsement. No claim of EU verification. Full document required. Cover alone insufficient.</p></div>
+<div class="box" id="contact" style="text-align:center"><div class="tag-wrap"><span class="tag">BOX 10 - OFFICIAL CONTACT</span></div><h2>10. Official Contact - The Jamil Doctrine</h2><p>This Doctrine was authored in Abbottabad, Pakistan - Origin of the Doctrine. Author is Muhammad Jamil Tanoli, independent researcher. Classification: Independent citizen proposal - No claim of official UN endorsement.</p>
+<!-- USTAD FIX: QR - Ab chota, 240px, zoom out khatam -->
+<img class="qr-small" src="qr.png" alt="Official Contact QR Code - Muhammad Jamil Tanoli" loading="lazy" width="240" height="240">
+<p class="email-fix"><a href="mailto:mjamiltanoli.official@gmail.com">mjamiltanoli.official@gmail.com</a></p><p>Abbottabad, Pakistan - Origin - The City of Peace to UN</p><div style="text-align:center; margin-top:18px;"><a class="link-uno" href="mailto:mjamiltanoli.official@gmail.com">Contact - Send Email</a><a class="link-uno" href="Contact.html">Contact Page</a></div><p style="margin-top:28px; font-weight:700;">© 2026 Muhammad Jamil Tanoli - V77 - Origin Abbottabad</p></div>
+<div class="box" id="legal"><div class="tag-wrap"><span class="tag">BOX 11 - FINAL LEGAL ASSESSMENT</span></div><h2>11. Final Legal Assessment - FINAL</h2><ul class="heavy"><li><b>Q1 VCLT Art. 53:</b> Does it create a new Jus Cogens right for AI?<br>Answer: No. De Lege Ferenda proposal only. Does not assert a new rule.</li><li><b>Q2 UN Charter Art. 39:</b> Does this activate Article 39?<br>Answer: No. Only the Security Council may determine whether a threat to the peace exists.</li><li><b>Q3 Head of State:</b> Does it establish a new rule?<br>Answer: No. Proposes consideration by highest representatives. Proposed governance principle only.</li><li><b>Q4 Two Internets:</b> Supporting text, feasibility?<br>Answer: Provided - ITU, Outer Space Treaty, UNESCO. Further examination is needed.</li><li><b>Q5 DOI:</b> Does DOI prove UN approval?<br>Answer: No. DOI only for archiving. No endorsement claim. DOI 10.5281/zenodo.24540167 is provided for reference only.</li><li><b>Q6 Cover:</b> Is the cover alone sufficient?<br>Answer: No. Full document required. Cover insufficient.</li></ul><p><b>Final Classification:</b> Independent citizen proposal submitted for consideration; no claim of official UN endorsement. Does not claim that Head of State immunity creates new law. Proposes that Heads of State, as the highest representatives of their respective states, should receive an assessment of AI risks.</p><p><b>Reference 1 - Montevideo Convention (1933):</b> Cited separately for Statehood Criteria - Permanent population, defined territory, government, and capacity to enter into relations with other states.</p><p><b>Reference 2 - UN Charter:</b> Cited separately for Sovereignty and Non-Intervention - Article 2(1) Sovereign Equality, and Article 2(4) Prohibition of Threat or Use of Force.</p><p>Other References: VCDR 1961, UN Charter Article 99, Article 71.</p><p>The proposal is addressed to the UN Secretary-General, the Permanent Mission of Pakistan to the United Nations, OHCHR, and the International Court of Justice, for any preliminary assessment, referral, or response that the respective institutions consider appropriate within their mandates and procedures.</p><div style="text-align:center; margin-top:20px;"><a class="link-uno" href="https://www.un.org/en/about-us/un-charter/full-text" target="_blank" rel="noopener noreferrer">UN Charter Full Text</a><a class="link-uno" href="https://www.un.org/ecosoc/en/content/resolution-199631" target="_blank" rel="noopener noreferrer">ECOSOC Res 1996/31</a></div></div>
+<div class="box"><h2 style="text-align:center;">All Chapters - Daily One Chapter</h2><p style="text-align:center;">Chapters are separate pages, not Boxes. Boxes 1 to 11 are above.</p><p style="text-align:center;"><a class="link" href="Chapter1.html">Chapter 1</a><a class="link" href="Chapter2.html">Chapter 2</a><a class="link" href="Chapter3.html">Chapter 3</a><a class="link" href="Chapter4.html">Chapter 4</a><a class="link" href="Chapter5.html">Chapter 5</a><a class="link" href="Chapter6.html">Chapter 6</a><a class="link" href="Chapter7.html">Chapter 7</a><a class="link" href="Chapter8.html">Chapter 8</a><a class="link" href="Chapter9.html">Chapter 9</a><a class="link" href="Chapter10.html">Chapter 10</a></p></div>
+<div class="box"><h2 style="text-align:center;">About &amp; Contact</h2><p style="text-align:center;"><a class="link" href="about.html">About - Muhammad Jamil Tanoli - Origin Abbottabad</a><a class="link" href="Contact.html">Contact - Official Contact</a><a class="link" href="mailto:mjamiltanoli.official@gmail.com">Email - mjamiltanoli.official@gmail.com</a><a class="link" href="https://independent.academia.edu/MuhammadJamilTanoli" target="_blank" rel="noopener noreferrer">Academia Profile - Muhammad Jamil Tanoli - Follow</a></p></div>
+<div class="footer">The Jamil Doctrine - V77 FINAL READABLE<br>By Muhammad Jamil Tanoli - Two Internets + Neutral Satellite Under UN<br>Origin: Abbottabad, Pakistan to UN - Independent Proposal<br>No Claim of Official UN Endorsement - Independent Citizen Proposal 2026<br>All Rights Reserved - 2026 - mjamiltanoli.official@gmail.com</div>
+<div style="text-align:center; padding: 10px 0 40px;"><img src="logo-blue.png" alt="Logo" loading="lazy" width="260" height="auto" style="width:260px; height:auto;"></div>
 <a href="#" class="back-top" title="Back to top">↑</a>
-
 </body>
 </html>
