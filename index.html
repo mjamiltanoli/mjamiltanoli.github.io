@@ -54,7 +54,8 @@
         .summary-line {
             background: linear-gradient(135deg, #123a6b, #1a4e8e);
             color: #eaf6ff; font-weight: 700; font-size: 1.05rem; line-height: 1.7;
-            padding: 22px 24px; border-radius: 16px;   max-width: 98%; 25px rgba(139, 198, 236, 0.25); text-align: left;
+            padding: 22px 24px; border-radius: 16px; max-width: 98%;
+            box-shadow: 0 4px 25px rgba(139, 198, 236, 0.25); text-align: left;
             word-wrap: break-word; overflow-wrap: break-word;
         }
         .box {
@@ -90,8 +91,7 @@
         ul.heavy { list-style: none; padding: 0; margin: 16px 0; }
         ul.heavy li { padding: 16px 18px; background: rgba(139, 198, 236, 0.12); border-left: 5px solid #6bb3e6; margin: 12px 0; border-radius: 0 12px 12px 0; font-size: 16px; line-height: 1.7; }
 
-        /* ===== USTAD FIX - DONO TASVEERON KA SIZE - YAHAN SE ===== */
-        /* 1. MAP WALI TASVEER - V77 */
+        /* ===== USTAD FIX - QR BARA ===== */
         img.res {
             width: 100%;
             max-width: 680px;
@@ -102,32 +102,17 @@
             border-radius: 14px;
             border: 2px solid #6bb3e6;
         }
-        /* 2. QR WALI TASVEER - CHOTI */
+        /* QR CARD - FULL WIDTH - BARA */
         img.qr-small {
-    width: 100%;
-    max-width: 680px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border: 2px solid #6bb3e6;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 8px;
-
-
-}
- /* LOGO - CHOTA */
-        img.qr-small {
-    width: 100%;
-    max-width: 900px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border: 2px solid #6bb3e6;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 0px;
-}
+            width: 100% !important;
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+            margin: 20px auto;
+            border: 2px solid #6bb3e6;
+            border-radius: 14px;
+            background: #ffffff;
+            padding: 0px;
         }
         /* ===== USTAD FIX KHATAM ===== */
 
@@ -149,13 +134,13 @@
             .hero { padding: 40px 16px 35px; }
             .hero h1 { font-size: 1.9rem; letter-spacing: 1px; }
             .hero h2 { font-size: 1.15rem; }
-            .box { padding: 24px 18px; width: 95%; }
+            .box { padding: 12px 10px; width: 98%; }
             .box h2 { font-size: 1.25rem; }
             .summary-line { font-size: 0.98rem; padding: 18px; }
             .nav a { font-size: 12px; padding: 5px 10px; }
             ul.heavy li { font-size: 15px; padding: 14px; }
             img.res { max-width: 100%; }
-            img.qr-small { width: 200px; }
+            img.qr-small { width: 100% !important; max-width: 100% !important; }
         }
     </style>
 </head>
@@ -274,7 +259,6 @@
     <div class="uic-box">
         <p><b>UIC Correction Q4:</b> Two Internets - Supporting text, feasibility? Answer: Provided - ITU Constitution Art. 1, Outer Space Treaty Arts. 1-2, UNESCO AI Ethics. Feasibility to be examined by competent bodies. Not claimed unilaterally. This box preserves the original vision without distortion. No political or commercial objective added. How neutral governance would work in practice - administration, oversight, operational method - is proposed for examination by competent UN bodies, not decided here.</p>
     </div>
-    <!-- PICTURE 1 - MAP - V77 - SIZE FIXED -->
     <img class="res" src="jamil-doctrine-map.png" alt="The Jamil Doctrine V77 - Two Internets Solution Map - Illustration only" loading="lazy" width="680" height="380">
     <p class="caption">Illustration only - Written text V77 above is authoritative. Map is only for easy understanding.</p>
 </div>
@@ -307,9 +291,7 @@
     <div class="tag-wrap"><span class="tag">BOX 10 - OFFICIAL CONTACT</span></div>
     <h2>10. Official Contact - The Jamil Doctrine</h2>
     <p>This Doctrine was authored in Abbottabad, Pakistan - Origin of the Doctrine. Author is Muhammad Jamil Tanoli, independent researcher. Classification: Independent citizen proposal - No claim of official UN endorsement.</p>
-    <!-- PICTURE 2 - QR - SIZE FIXED - CHOTI -->
-    <img class="qr-small" src="qr.png" alt="Official Contact QR Code - Muhammad Jamil Tanoli" loading="lazy"
-        width="100%">
+    <img class="qr-small" src="qr.png" alt="Official Contact QR Code - Muhammad Jamil Tanoli" loading="lazy" width="100%">
     <p class="email-fix"><a href="mailto:mjamiltanoli.official@gmail.com">mjamiltanoli.official@gmail.com</a></p>
     <p>Abbottabad, Pakistan - Origin - The City of Peace to UN</p>
     <div style="text-align:center; margin-top:18px;">
