@@ -1,55 +1,75 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>https://mjamiltanoli.github.io/</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>1.0000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/about.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/about.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Contact.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Contact.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter1.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter1.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter2.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter2.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter3.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter3.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter4.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter4.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter5.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter5.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter6.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter6.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter7.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter7.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter8.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter8.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter9.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter9.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://mjamiltanoli.github.io/Chapter10.html</loc>
-    <lastmod>2026-12-07</lastmod>
+       <loc>https://mjamiltanoli.github.io/Chapter10.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://mjamiltanoli.github.io/index.html</loc>
+       <lastmod>2026-12-07T18:41:31+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
 </urlset>
