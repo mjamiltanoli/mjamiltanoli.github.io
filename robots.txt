@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mjamiltanoli.github.io/sitemap.xml
+sitemap: https://mjamiltanoli.github.io/sitemap.xml
